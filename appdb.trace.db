@@ -1,0 +1,21 @@
+2026-01-24 13:51:55.083763-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table [*]order (id uuid not null, oreder_date timestamp(6) with time zone, customer_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table order (id uuid not null, oreder_date timestamp(6) with time zone, customer_id uuid, primary key (id)) [42001-240]
+2026-01-24 13:51:55.092077-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "alter table if exists [*]order add constraint FKb8tboo4d95mh8gavvovwbb7vg foreign key (customer_id) references customer"; expected "identifier"; SQL statement:
+alter table if exists order add constraint FKb8tboo4d95mh8gavvovwbb7vg foreign key (customer_id) references customer [42001-240]
+2026-01-24 13:51:55.095104-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "alter table if exists order_products add constraint FKoqpgoc81npyup5ma3idjwj0xo foreign key (order_id) references [*]order"; expected "identifier"; SQL statement:
+alter table if exists order_products add constraint FKoqpgoc81npyup5ma3idjwj0xo foreign key (order_id) references order [42001-240]
+2026-01-24 13:55:38.109633-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table [*]order (id uuid not null, oreder_date timestamp(6) with time zone, customer_id uuid, primary key (id))"; expected "identifier"; SQL statement:
+create table order (id uuid not null, oreder_date timestamp(6) with time zone, customer_id uuid, primary key (id)) [42001-240]
+2026-01-24 13:55:38.114017-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "alter table if exists [*]order add constraint FKb8tboo4d95mh8gavvovwbb7vg foreign key (customer_id) references customer"; expected "identifier"; SQL statement:
+alter table if exists order add constraint FKb8tboo4d95mh8gavvovwbb7vg foreign key (customer_id) references customer [42001-240]
+2026-01-24 13:55:38.114655-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "alter table if exists order_products add constraint FKoqpgoc81npyup5ma3idjwj0xo foreign key (order_id) references [*]order"; expected "identifier"; SQL statement:
+alter table if exists order_products add constraint FKoqpgoc81npyup5ma3idjwj0xo foreign key (order_id) references order [42001-240]
+2026-01-24 14:00:55.503378-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TABLE ORDER""TABLE ORDER_products" not found; SQL statement:
+SELECT * FROM "TABLE ORDER""TABLE ORDER_products" [42102-240]
